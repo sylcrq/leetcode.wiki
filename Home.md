@@ -1,8 +1,11 @@
-**# Leetcode刷题总结**
+# Leetcode刷题总结
+
 一般的解题思路：
 
-1. 当问题可以分解为相同（较小规模）的子问题，可以考虑使用递归
+1. 当问题可以分解为相同（较小规模）的子问题时，可以考虑使用递归
 1.1 关于如何设计递归函数？
+
+例如：[Combinations](https://oj.leetcode.com/problems/combinations/), [Permutations](https://oj.leetcode.com/problems/permutations/), ...
 
 2. 二叉树相关的问题，一般都可以考虑使用递归
 2.1 深度优先搜索 DFS（Depth-First Search）非递归实现可以使用栈（stack）作为辅助工具
