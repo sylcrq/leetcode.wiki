@@ -6,7 +6,7 @@
 
 * 关于如何设计**递归函数**？
 
-例如：[Combinations](https://oj.leetcode.com/problems/combinations/), [Permutations](https://oj.leetcode.com/problems/permutations/),
+例如：排列组合 [Combinations](https://oj.leetcode.com/problems/combinations/), [Permutations](https://oj.leetcode.com/problems/permutations/), ...
 
 2) **二叉树**相关的问题，一般都可以考虑使用**递归**
 
@@ -17,6 +17,12 @@
 3) **链表**相关的问题
 
 4) **数组**相关的问题
+
+* 删除有序数组中重复的元素：[Remove Duplicates from Sorted Array](https://oj.leetcode.com/problems/remove-duplicates-from-sorted-array/), [Remove Duplicates from Sorted Array II](https://oj.leetcode.com/problems/remove-duplicates-from-sorted-array-ii/), ...
+
+* 合并两个有序数组：[Merge Sorted Array](https://oj.leetcode.com/problems/merge-sorted-array/)
+
+_为了避免无谓的重复移动数组元素（插入/删除某个元素时）, 可以通过数组靠后的元素逐个覆盖前面的元素（时间复杂度O（N））, 从后向前合并（时间复杂度O（M+N））_
 
 5) **动态规划** DP（Dynamic Programming）
 
