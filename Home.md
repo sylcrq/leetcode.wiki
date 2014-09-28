@@ -34,6 +34,8 @@ _为了避免无谓的重复移动数组元素（插入/删除某个元素时）
 
 * [动态规划：从新手到专家](http://hawstein.com/posts/dp-novice-to-advanced.html)
 
+例如： [Climbing Stairs](https://oj.leetcode.com/problems/climbing-stairs/)
+
 6) **贪心**
 
 7) **回溯**
