@@ -6,13 +6,17 @@
 
 * 关于如何设计**递归函数**？
 
-例如：排列组合 [Combinations](https://oj.leetcode.com/problems/combinations/), [Permutations](https://oj.leetcode.com/problems/permutations/), ...
+例1. 排列组合： [Combinations](https://oj.leetcode.com/problems/combinations/), [Permutations](https://oj.leetcode.com/problems/permutations/)
+
+例2. 螺旋矩阵： [Spiral Matrix](https://oj.leetcode.com/problems/spiral-matrix/), [Spiral Matrix II](https://oj.leetcode.com/problems/spiral-matrix-ii/)（递归的思路, 边界条件）
 
 2) **二叉树**相关的问题，一般都可以考虑使用**递归**
 
 * 深度优先搜索 DFS（Depth-First Search）非递归实现可以使用**栈（stack）**作为辅助工具
 
 * 广度优先搜索 BFS（Breadth-First Search）非递归实现可以使用**队列（queue）**作为辅助工具
+
+例1. 递归（recursive）与迭代（iterative）solution： [Maximum Depth of Binary Tree](https://oj.leetcode.com/problems/maximum-depth-of-binary-tree/)
 
 3) **链表**相关的问题
 
