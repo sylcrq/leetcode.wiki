@@ -18,6 +18,8 @@
 
 例1. 递归（recursive）与迭代（iterative）solution： [Maximum Depth of Binary Tree](https://oj.leetcode.com/problems/maximum-depth-of-binary-tree/)
 
+例2. 递归：[Same Tree](https://oj.leetcode.com/problems/same-tree/)
+
 3) **链表**相关的问题
 
 4) **数组**相关的问题
