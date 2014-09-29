@@ -28,6 +28,8 @@
 
 _为了避免无谓的重复移动数组元素（插入/删除某个元素时）, 可以通过数组靠后的元素逐个覆盖前面的元素（时间复杂度O（N））, 从后向前合并（时间复杂度O（M+N））_
 
+* 一种特别的二分查找（Binary Search）：[Search in Rotated Sorted Array](https://oj.leetcode.com/problems/search-in-rotated-sorted-array/), [Search in Rotated Sorted Array II](https://oj.leetcode.com/problems/search-in-rotated-sorted-array-ii/)
+
 5) **动态规划** DP（Dynamic Programming）
 
 * 比较难，关键是要能想到状态转移方程
