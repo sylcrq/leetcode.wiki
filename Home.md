@@ -22,6 +22,14 @@ _广度优先搜索 **BFS**（Breadth-First Search）非递归实现可以使用
 
 * 递归：[Same Tree](https://oj.leetcode.com/problems/same-tree/)
 
+* **前序遍历**（Preorder）：[Binary Tree Preorder Traversal](https://oj.leetcode.com/problems/binary-tree-preorder-traversal/)，
+递归解法很简单就不说了，迭代解法借助stack来实现，也很简单，取出栈顶节点，并将其右、左子节点压栈。
+
+* **中序遍历**（Inorder）：[Binary Tree Inorder Traversal](https://oj.leetcode.com/problems/binary-tree-inorder-traversal/)，
+迭代解法，不断遍历非空左子节点并压栈，然后取出栈顶节点，访问其右子节点
+
+* **后序遍历**（Postorder）：[Binary Tree Postorder Traversal](https://oj.leetcode.com/problems/binary-tree-postorder-traversal/)
+
 ***
 
 3) **链表**相关的问题
