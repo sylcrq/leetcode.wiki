@@ -6,6 +6,22 @@
 
 _关于如何设计**递归函数**？_
 
+**stackoverflow**：[How to perform a recursive search?](http://stackoverflow.com/questions/9304469/how-to-perform-a-recursive-search/9314805#9314805)
+
+    Result M(Problem prob)
+    {
+        if (<problem can be solved easily>)
+            return <easy solution>;
+        // The problem cannot be solved easily.
+        Problem smaller1 = <reduce problem to smaller problem>
+        Result result1 = M(smaller1);
+        Problem smaller2 = <reduce problem to smaller problem>
+        Result result2 = M(smaller2);
+        ...
+        Result finalResult = <combine all results of smaller problem to solve large problem>
+        return finalResult;
+    }
+
 * 排列组合： [Combinations](https://oj.leetcode.com/problems/combinations/), [Permutations](https://oj.leetcode.com/problems/permutations/)
 
 * 螺旋矩阵： [Spiral Matrix](https://oj.leetcode.com/problems/spiral-matrix/), [Spiral Matrix II](https://oj.leetcode.com/problems/spiral-matrix-ii/)（递归的思路, 注意边界条件）
