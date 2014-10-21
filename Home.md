@@ -88,6 +88,8 @@ _为了避免无谓的重复移动数组元素（插入/删除某个元素时）
 
 * 时间复杂度O(log N)
 
+* **binary search**：[Search for a Range](https://oj.leetcode.com/problems/search-for-a-range/)
+
 ***
 
 10) 其他一些**技巧性**方法
