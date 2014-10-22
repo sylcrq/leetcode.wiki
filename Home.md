@@ -88,7 +88,7 @@ _为了避免无谓的重复移动数组元素（插入/删除某个元素时）
 
 * 时间复杂度O(log N)
 
-* **Binary Search**：（元素必须是已经排序的）[Search for a Range](https://oj.leetcode.com/problems/search-for-a-range/)
+* **Binary Search**（元素必须是已经排序的）：[Search for a Range](https://oj.leetcode.com/problems/search-for-a-range/) （两次二分）
 
 ***
 
