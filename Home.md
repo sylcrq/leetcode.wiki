@@ -38,7 +38,10 @@ _广度优先搜索 **BFS**（Breadth-First Search）非递归实现可以使用
 
 * 递归（recursive）与迭代（iterative）solution： [Maximum Depth of Binary Tree](https://oj.leetcode.com/problems/maximum-depth-of-binary-tree/)
 
-* 递归：[Same Tree](https://oj.leetcode.com/problems/same-tree/)
+* 递归：[Same Tree](https://oj.leetcode.com/problems/same-tree/), 
+
+  [Convert Sorted Array to Binary Search Tree](https://oj.leetcode.com/problems/convert-sorted-array-to-binary-search-tree/), 
+  [Convert Sorted List to Binary Search Tree](https://oj.leetcode.com/problems/convert-sorted-list-to-binary-search-tree/)
 
 * **前序遍历**（Preorder）：[Binary Tree Preorder Traversal](https://oj.leetcode.com/problems/binary-tree-preorder-traversal/)，
 递归解法很简单就不说了，迭代解法借助stack来实现，也很简单，取出栈顶节点，并将其右、左子节点压栈。
