@@ -65,9 +65,13 @@ _为了避免无谓的重复移动数组元素（插入/删除某个元素时）
 
 * **二分查找**（Binary Search）的一种应用：[Search in Rotated Sorted Array](https://oj.leetcode.com/problems/search-in-rotated-sorted-array/), [Search in Rotated Sorted Array II](https://oj.leetcode.com/problems/search-in-rotated-sorted-array-ii/)
 
+5) **字符串**相关的问题
+
+  例如：[Longest Common Prefix](https://oj.leetcode.com/problems/longest-common-prefix/)
+
 ***
 
-5) **动态规划** DP（Dynamic Programming）
+6) **动态规划** DP（Dynamic Programming）
 
 * 比较难，关键是要能想到状态转移方程
 
@@ -79,15 +83,15 @@ _为了避免无谓的重复移动数组元素（插入/删除某个元素时）
 
 ***
 
-6) **贪心**
+7) **贪心**
 
-7) **回溯**
+8) **回溯**
 
 * N皇后问题
 
-8) **分治**
+9) **分治**
 
-9) **二分/折半**
+10) **二分/折半**
 
 * 时间复杂度O(log N)
 
@@ -95,7 +99,7 @@ _为了避免无谓的重复移动数组元素（插入/删除某个元素时）
 
 ***
 
-10) 其他一些**技巧性**方法
+11) 其他一些**技巧性**方法
 
 * 相同的数**异或（^）**结果为0：[Single Number](https://oj.leetcode.com/problems/single-number/)
 
