@@ -112,8 +112,7 @@ _为了避免无谓的重复移动数组元素（插入/删除某个元素时）
 
 * 循环获取整数的每一位：[Reverse Integer ](https://oj.leetcode.com/problems/reverse-integer/)
 
-`while(x != 0)
-{
-int value = x % 10;
-x = x / 10;
-}`
+        while(x != 0) {
+            int value = x % 10;
+            x = x / 10;
+        }
