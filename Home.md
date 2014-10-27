@@ -55,7 +55,11 @@ _广度优先搜索 **BFS**（Breadth-First Search）非递归实现可以使用
 
 3) **链表**相关的问题
 
+* **链表**中的元素只能是**顺序访问**的。
+
 4) **数组**相关的问题
+
+* **数组**中的元素可以根据位置下标进行**随机访问**。
 
 * 删除有序数组中重复的元素：[Remove Duplicates from Sorted Array](https://oj.leetcode.com/problems/remove-duplicates-from-sorted-array/), [Remove Duplicates from Sorted Array II](https://oj.leetcode.com/problems/remove-duplicates-from-sorted-array-ii/), ...
 
@@ -67,7 +71,10 @@ _为了避免无谓的重复移动数组元素（插入/删除某个元素时）
 
 5) **字符串**相关的问题
 
-  例如：[Longest Common Prefix](https://oj.leetcode.com/problems/longest-common-prefix/)
+  例如：[Longest Common Prefix](https://oj.leetcode.com/problems/longest-common-prefix/), 
+  [Count and Say](https://oj.leetcode.com/problems/count-and-say/)
+
+* C/C++中**字符串**是以字符 **'\0'** 结尾，这是在字符串处理中可以加以利用的特点！
 
 ***
 
