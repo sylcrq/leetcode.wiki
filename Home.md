@@ -32,14 +32,16 @@ _关于如何设计**递归函数**？_
 
 2) **二叉树**相关的问题，一般都可以考虑使用**递归**
 
-_深度优先搜索 **DFS**（Depth-First Search）非递归实现可以使用**栈（stack）**作为辅助工具_
+  _深度优先搜索 **DFS**（Depth-First Search）：非递归实现可以使用**栈（stack）**作为辅助工具_
 
-_广度优先搜索 **BFS**（Breadth-First Search）非递归实现可以使用**队列（queue）**作为辅助工具_
+  例题：[Path Sum](https://oj.leetcode.com/problems/path-sum/), 
+  [Path Sum II](https://oj.leetcode.com/problems/path-sum-ii/)
+
+  _广度优先搜索 **BFS**（Breadth-First Search）非递归实现可以使用**队列（queue）**作为辅助工具_
 
 * 递归（recursive）与迭代（iterative）solution： [Maximum Depth of Binary Tree](https://oj.leetcode.com/problems/maximum-depth-of-binary-tree/)
 
 * 递归：[Same Tree](https://oj.leetcode.com/problems/same-tree/), 
-
   [Convert Sorted Array to Binary Search Tree](https://oj.leetcode.com/problems/convert-sorted-array-to-binary-search-tree/), 
   [Convert Sorted List to Binary Search Tree](https://oj.leetcode.com/problems/convert-sorted-list-to-binary-search-tree/)
 
