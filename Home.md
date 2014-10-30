@@ -103,11 +103,20 @@ _为了避免无谓的重复移动数组元素（插入/删除某个元素时）
 
 7) **贪心**
 
-8) **回溯**
+***
+
+8) **回溯**（**Backtracking**）
 
 * N皇后问题
 
+  例题：[Subsets](https://oj.leetcode.com/problems/subsets/), 
+[Subsets II](https://oj.leetcode.com/problems/subsets-ii/)
+
+***
+
 9) **分治**
+
+***
 
 10) **二分/折半**
 
