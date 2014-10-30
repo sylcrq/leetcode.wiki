@@ -61,6 +61,10 @@ _关于如何设计**递归函数**？_
 
 * **链表**中的元素只能是**顺序访问**的。
 
+  例题：[Partition List ](https://oj.leetcode.com/problems/partition-list/)（**Two Pointers** / 双指针问题）
+
+***
+
 4) **数组**相关的问题
 
 * **数组**中的元素可以根据位置下标进行**随机访问**。
@@ -72,6 +76,8 @@ _关于如何设计**递归函数**？_
 _为了避免无谓的重复移动数组元素（插入/删除某个元素时）, 可以通过数组靠后的元素逐个覆盖前面的元素（时间复杂度O（N））, 从后向前合并（时间复杂度O（M+N））_
 
 * **二分查找**（Binary Search）的一种应用：[Search in Rotated Sorted Array](https://oj.leetcode.com/problems/search-in-rotated-sorted-array/), [Search in Rotated Sorted Array II](https://oj.leetcode.com/problems/search-in-rotated-sorted-array-ii/)
+
+***
 
 5) **字符串**相关的问题
 
