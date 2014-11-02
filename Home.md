@@ -126,7 +126,16 @@ _为了避免无谓的重复移动数组元素（插入/删除某个元素时）
 
 ***
 
-11) 其他一些**技巧性**方法
+11) **Hash表** 和 **Two Pointers**
+
+  几道相同类型的题目：[Two Sum ](https://oj.leetcode.com/problems/two-sum/), 
+[3Sum ](https://oj.leetcode.com/problems/3sum/), 
+[3Sum Closest ](https://oj.leetcode.com/problems/3sum-closest/), 
+[4Sum ](https://oj.leetcode.com/problems/4sum/)
+
+***
+
+12) 其他一些**技巧性**方法
 
 * 相同的数**异或（^）**结果为0：[Single Number](https://oj.leetcode.com/problems/single-number/)
 
