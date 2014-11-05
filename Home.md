@@ -124,6 +124,10 @@ _为了避免无谓的重复移动数组元素（插入/删除某个元素时）
 
 * **Binary Search**（元素必须是已经排序的）：[Search for a Range](https://oj.leetcode.com/problems/search-for-a-range/) （两次二分）
 
+* 求**x**(double)**的n**(int)**次方**：[Pow(x, n)](https://oj.leetcode.com/problems/powx-n/)
+  
+  **避免大量的重复计算**，时间复杂度从**O(N)**降到**O(lgN)**
+
 ***
 
 11) **Hash表** 和 **Two Pointers**
@@ -144,4 +148,10 @@ _为了避免无谓的重复移动数组元素（插入/删除某个元素时）
         while(x != 0) {
             int value = x % 10;
             x = x / 10;
+        }
+
+* double类型数据与0进行比较：
+
+        if( fabs(double_number) < 10e-7 ) {
+            ......
         }
