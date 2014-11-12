@@ -63,6 +63,8 @@ _关于如何设计**递归函数**？_
 
   例题：[Partition List ](https://oj.leetcode.com/problems/partition-list/)（**Two Pointers** / 双指针问题）
 
+  链表反转：[Reverse Linked List II](https://oj.leetcode.com/problems/reverse-linked-list-ii/)（仔细分析可以发现规律）
+
 ***
 
 4) **数组**相关的问题
