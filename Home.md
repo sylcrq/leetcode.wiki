@@ -133,6 +133,9 @@ _为了避免无谓的重复移动数组元素（插入/删除某个元素时）
 
 * 求**x**(double)**的n**(int)**次方**：[Pow(x, n)](https://oj.leetcode.com/problems/powx-n/)
   
+  求平方根：[Sqrt(x)](https://oj.leetcode.com/problems/sqrtx/)
+（另一种数学解法：[牛顿迭代](http://www.2cto.com/kf/201206/137256.html)）
+
   **避免大量的重复计算**，时间复杂度从**O(N)**降到**O(lgN)**
 
 ***
