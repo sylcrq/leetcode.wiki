@@ -149,7 +149,17 @@ _为了避免无谓的重复移动数组元素（插入/删除某个元素时）
 
 ***
 
-12) 其他一些**技巧性**方法
+12) 数据结构
+
+* [LRU Cache](https://oj.leetcode.com/problems/lru-cache/)（**Hash Map + 双向链表**）
+
+  1. [如何用C++实现一个LRU Cache](http://www.hawstein.com/posts/lru-cache-impl.html)
+  2. [Implement LRU Cache](http://www.geeksforgeeks.org/implement-lru-cache/)
+  3. [LRU cache implementation in C++](http://timday.bitbucket.org/lru.html)
+
+***
+
+13) 其他一些**技巧性**方法
 
 * 相同的数**异或（^）**结果为0：[Single Number](https://oj.leetcode.com/problems/single-number/)
 
