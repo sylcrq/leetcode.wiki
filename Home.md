@@ -86,6 +86,9 @@ _为了避免无谓的重复移动数组元素（插入/删除某个元素时）
   例如：[Longest Common Prefix](https://oj.leetcode.com/problems/longest-common-prefix/), 
   [Count and Say](https://oj.leetcode.com/problems/count-and-say/)
 
+  字符串转整数：[String to Integer (atoi)](https://oj.leetcode.com/problems/string-to-integer-atoi/)
+（去除开头的white-space字符；系统调用**isdigit()**, **isspace()**等）
+
 * C/C++中**字符串**是以字符 **'\0'** 结尾，这是在字符串处理中可以加以利用的特点！
 
 ***
