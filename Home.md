@@ -104,7 +104,8 @@ _为了避免无谓的重复移动数组元素（插入/删除某个元素时）
   [Unique Paths](https://oj.leetcode.com/problems/unique-paths/), 
   [Minimum Path Sum](https://oj.leetcode.com/problems/minimum-path-sum/)
 
-  **二维DP**： [Edit Distance ](https://oj.leetcode.com/problems/edit-distance/)
+  **二维DP**： [Edit Distance ](https://oj.leetcode.com/problems/edit-distance/),
+  [Distinct Subsequences](https://oj.leetcode.com/problems/distinct-subsequences/)
 
 ***
 
