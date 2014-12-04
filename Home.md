@@ -148,6 +148,8 @@ _为了避免无谓的重复移动数组元素（插入/删除某个元素时）
 [3Sum Closest ](https://oj.leetcode.com/problems/3sum-closest/), 
 [4Sum ](https://oj.leetcode.com/problems/4sum/)
 
+  **Hash Table:** [Anagrams](https://oj.leetcode.com/problems/anagrams/) (关于字符串hash：[各种字符串Hash函数比较](https://www.byvoid.com/blog/string-hash-compare))
+
 ***
 
 12) 数据结构
