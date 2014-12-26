@@ -102,7 +102,10 @@ _为了避免无谓的重复移动数组元素（插入/删除某个元素时）
   **一维DP**： [Climbing Stairs](https://oj.leetcode.com/problems/climbing-stairs/), 
   [Unique Binary Search Trees ](https://oj.leetcode.com/problems/unique-binary-search-trees/), 
   [Unique Paths](https://oj.leetcode.com/problems/unique-paths/), 
-  [Minimum Path Sum](https://oj.leetcode.com/problems/minimum-path-sum/)
+  [Minimum Path Sum](https://oj.leetcode.com/problems/minimum-path-sum/), 
+
+  [Best Time to Buy and Sell Stock](https://oj.leetcode.com/problems/best-time-to-buy-and-sell-stock/), 
+  [Best Time to Buy and Sell Stock III](https://oj.leetcode.com/problems/best-time-to-buy-and-sell-stock-iii/)
 
   **二维DP**： [Edit Distance ](https://oj.leetcode.com/problems/edit-distance/),
   [Distinct Subsequences](https://oj.leetcode.com/problems/distinct-subsequences/)
@@ -110,6 +113,8 @@ _为了避免无谓的重复移动数组元素（插入/删除某个元素时）
 ***
 
 7) **贪心**
+
+* 例如：[Best Time to Buy and Sell Stock II](https://oj.leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/)
 
 ***
 
@@ -154,7 +159,7 @@ _为了避免无谓的重复移动数组元素（插入/删除某个元素时）
 
 12) **图**
 
-无向图的遍历：[Clone Graph](https://oj.leetcode.com/problems/clone-graph/)
+* 无向图的遍历：[Clone Graph](https://oj.leetcode.com/problems/clone-graph/)
 
 ***
 
