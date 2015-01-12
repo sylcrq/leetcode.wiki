@@ -173,13 +173,15 @@ _为了避免无谓的重复移动数组元素（插入/删除某个元素时）
 
 ***
 
-14) 一些常见的排序算法
+14) 一些常见的**排序算法**
 
 | Sorting Algorithm | Best     |  Average | Worst    |
 | ----------------- |:--------:|:--------:|---------:|
 | QuickSort         | O(nlogn) | O(nlogn) | O(n^2)   |
 | MergeSort         | O(nlogn) | O(nlogn) | O(nlogn) |
 | HeapSort          | O(nlogn) | O(nlogn) | O(nlogn) |
+
+[三种线性排序算法 计数排序、桶排序与基数排序](https://www.byvoid.com/blog/sort-radix)
 
 ***
 
