@@ -144,6 +144,9 @@ _为了避免无谓的重复移动数组元素（插入/删除某个元素时）
 
   **避免大量的重复计算**，时间复杂度从**O(N)**降到**O(lgN)**
 
+* 二分查找的应用：[Median of Two Sorted Arrays](https://oj.leetcode.com/problems/median-of-two-sorted-arrays/), 这个问题可以延伸为 [Find the k-th Smallest Element in the Union of Two Sorted Arrays](http://leetcode.com/2011/01/find-k-th-smallest-element-in-union-of.html)
+
+
 ***
 
 11) **Hash表** 和 **Two Pointers**
