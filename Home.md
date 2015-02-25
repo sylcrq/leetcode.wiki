@@ -91,6 +91,8 @@ _为了避免无谓的重复移动数组元素（插入/删除某个元素时）
 
 * C/C++中**字符串**是以字符 **'\0'** 结尾，这是在字符串处理中可以加以利用的特点！
 
+* 相同类型的问题（**Hash Table**, **Two Pointers**）：[Longest Substring Without Repeating Characters](https://oj.leetcode.com/problems/longest-substring-without-repeating-characters/), [Substring with Concatenation of All Words](https://oj.leetcode.com/problems/substring-with-concatenation-of-all-words/)
+
 ***
 
 6) **动态规划** DP（**Dynamic Programming**）
