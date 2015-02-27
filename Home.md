@@ -122,7 +122,7 @@ _为了避免无谓的重复移动数组元素（插入/删除某个元素时）
 
 8) **回溯**（**Backtracking**）
 
-* N皇后问题
+* N皇后问题（[N-Queens](https://oj.leetcode.com/problems/n-queens/), [N-Queens II](https://oj.leetcode.com/problems/n-queens-ii/)）, [Sudoku Solver](https://oj.leetcode.com/problems/sudoku-solver/)都是相同的解法套路！
 
   例题：[Subsets](https://oj.leetcode.com/problems/subsets/), 
 [Subsets II](https://oj.leetcode.com/problems/subsets-ii/)
